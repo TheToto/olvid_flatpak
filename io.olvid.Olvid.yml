@@ -50,8 +50,8 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://static.olvid.io/linux/olvid-3.3.2.tar.gz
-        sha256: 59e7219fe4063fd2d0b6ff7d369d7960587d39a6011b64ca916cf45e6b816044
+        url: https://static.olvid.io/linux/olvid-3.4.0.tar.gz
+        sha256: 835288ee0286b169632e90be978be3a48cdbd462a8d26c922260d9c49ff3015c
         dest: olvid-app
         strip-components: 1
       - type: file
